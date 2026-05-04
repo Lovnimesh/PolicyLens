@@ -72,7 +72,7 @@ export default function ChatWidget() {
       {/* Chat Popup */}
       {isOpen && (
         <div
-          className="fixed bottom-24 right-6 w-full max-w-sm animate-in slide-in-from-bottom-4 fade-in duration-300"
+          className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-2xl animate-in fade-in duration-300"
           style={{
             background:
               "linear-gradient(135deg, rgba(10, 15, 30, 0.95) 0%, rgba(15, 23, 42, 0.95) 100%)",
@@ -140,7 +140,7 @@ export default function ChatWidget() {
 
             {/* Chat Window */}
             {!isMinimized && (
-              <div className="h-96 flex flex-col">
+              <div className="h-[600px] flex flex-col">
                 <ChatWindow isWidget={true} />
               </div>
             )}

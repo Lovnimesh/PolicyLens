@@ -18,10 +18,10 @@ export const Navbar = ({ sidebarOpen, setSidebarOpen }) => {
 
         <Link to="/" className="flex items-center gap-2">
           <div className="w-8 h-8 bg-gradient-to-br from-electric-500 to-amber-500 rounded flex items-center justify-center">
-            <span className="text-navy-900 font-bold text-sm">PP</span>
+            <span className="text-navy-900 font-bold text-sm">PL</span>
           </div>
           <span className="font-syne font-bold text-lg text-electric-300 hidden sm:inline">
-            PolicyPulse
+            PolicyLens
           </span>
         </Link>
       </div>

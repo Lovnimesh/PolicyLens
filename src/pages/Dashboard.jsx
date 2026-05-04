@@ -49,7 +49,7 @@ export const Dashboard = () => {
     <div className="p-6 pb-20">
       <div className="mb-8">
         <h1 className="font-syne font-bold text-4xl text-electric-300 mb-2">
-          PolicyPulse Dashboard
+          PolicyLens Dashboard
         </h1>
         <p className="text-navy-400">
           Real-time government policy change tracking
