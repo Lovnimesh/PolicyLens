@@ -8,6 +8,7 @@ import { Sidebar } from "./components/layout/Sidebar";
 import { Footer } from "./components/layout/Footer";
 import ChatWidget from "./components/chatbot/ChatWidget";
 import ChatPage from "./pages/ChatPage";
+import { Landing } from "./pages/Landing";
 import { Dashboard } from "./pages/Dashboard";
 import { PolicyDetail } from "./pages/PolicyDetail";
 import { TrackedPolicies } from "./pages/TrackedPolicies";
@@ -24,6 +25,9 @@ function App() {
           <Router basename="/Policylens">
             <div className="bg-navy-900 text-navy-100 min-h-screen font-plex-sans">
               <Routes>
+                {/* Landing page route */}
+                <Route path="/" element={<Landing />} />
+
                 {/* Full page chatbot route */}
                 <Route path="/chatbot" element={<ChatPage />} />
 
@@ -40,7 +44,7 @@ function App() {
                         <Sidebar isOpen={sidebarOpen} />
                         <main className="flex-1 lg:ml-64">
                           <Routes>
-                            <Route path="/" element={<Dashboard />} />
+                            <Route path="/home" element={<Dashboard />} />
                             <Route
                               path="/policy/:id"
                               element={<PolicyDetail />}

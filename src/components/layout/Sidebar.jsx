@@ -6,7 +6,7 @@ export const Sidebar = ({ isOpen }) => {
   const location = useLocation();
 
   const menuItems = [
-    { path: "/", label: "Dashboard", icon: BarChart3 },
+    { path: "/home", label: "Dashboard", icon: BarChart3 },
     { path: "/search", label: "Search", icon: Search },
     { path: "/timeline", label: "Timeline", icon: Clock },
     { path: "/tracked", label: "Watched", icon: AlertCircle },
